@@ -40,10 +40,10 @@ Service
 
 Recent News
 ======
-* **2026**: Paper accepted to the 2nd Workshop on LLMs for Social Reasoning and Simulation (NeurIPS 2026) - [SpecNorm: Evaluating LLM Sensitivity to Within-Country Subgroup Norms](/publication/2026-specnorm)
-* **Aug 2026**: Started my Ph.D. at the National University of Singapore
-* **Dec 2025**: Paper accepted to the 3rd AI Governance Workshop (AAAI 2026) - [CURE: Cultural Understanding and Reasoning Evaluation for "Thick" Alignment in LLMs](/publication/2026-cultural-understanding-evaluation)
-* **Nov 2025**: Paper accepted to IEEE BigData 2025 - [Tricks and Plug-ins for Gradient Boosting in Image Classification](/publication/2025-gradient-boosting-image-classification)
-* **Oct 2025**: Paper accepted to the 5th IEEE International Workshop on Multimodal AI (ICDM 2025) - [Topic Analysis with Side Information: A Neural-Augmented LDA Approach](/publication/2025-topic-analysis-side-information)
-* **Sep 2025**: Paper accepted to the 17th OPT Workshop on Optimization for Machine Learning (NeurIPS 2025) - [Tricks and Plug-ins for Gradient Boosting for Transformers](/publication/2025-gradient-boosting-transformers)
-* **Nov 2024**: Paper accepted to IEEE BigData 2024 - [Stochastic Large-Scale Machine Learning Algorithms with Distributed Features and Observations](/publication/2024-stochastic-distributed-algorithms)
+* [SpecNorm: Evaluating LLM Sensitivity to Within-Country Subgroup Norms](/publication/2026-specnorm) accepted to the 2nd Workshop on LLMs for Social Reasoning and Simulation (NeurIPS 2026)
+* Started my Ph.D. at the National University of Singapore (Aug 2026)
+* [CURE: Cultural Understanding and Reasoning Evaluation for "Thick" Alignment in LLMs](/publication/2026-cultural-understanding-evaluation) accepted to the 3rd AI Governance Workshop (AAAI 2026)
+* [Tricks and Plug-ins for Gradient Boosting in Image Classification](/publication/2025-gradient-boosting-image-classification) accepted to IEEE BigData 2025
+* [Topic Analysis with Side Information: A Neural-Augmented LDA Approach](/publication/2025-topic-analysis-side-information) accepted to the 5th IEEE International Workshop on Multimodal AI (ICDM 2025)
+* [Tricks and Plug-ins for Gradient Boosting for Transformers](/publication/2025-gradient-boosting-transformers) accepted to the 17th OPT Workshop on Optimization for Machine Learning (NeurIPS 2025)
+* [Stochastic Large-Scale Machine Learning Algorithms with Distributed Features and Observations](/publication/2024-stochastic-distributed-algorithms) accepted to IEEE BigData 2024
