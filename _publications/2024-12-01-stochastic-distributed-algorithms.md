@@ -6,6 +6,7 @@ permalink: /publication/2024-stochastic-distributed-algorithms
 excerpt: 'Developed the SODDA algorithm for efficient large-scale optimization under both feature and observation partitioning.'
 date: 2024-12-01
 venue: 'Proceedings of the 2024 IEEE International Conference on Big Data (BigData 2024)'
+venue_prefix: 'In'
 paperurl: 'https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10825730'
 citation: 'Biyi Fang, Truong Vo, and Diego Klabjan. (2024). Stochastic Large-Scale Machine Learning Algorithms with Distributed Features and Observations. <i>Proceedings of the 2024 IEEE International Conference on Big Data</i>.'
 ---

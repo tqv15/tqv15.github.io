@@ -8,6 +8,7 @@ redirect_from:
 excerpt: 'Introduced a sub-sequence selection strategy for transformer boosting, improving computational efficiency and enabling scaling to longer sequences.'
 date: 2025-12-03
 venue: '17th International OPT Workshop on Optimization for Machine Learning (NeurIPS 2025)'
+venue_prefix: 'In the'
 paperurl: 'https://arxiv.org/pdf/2508.02924'
 citation: 'Biyi Fang, Truong Vo, Jean Utke, and Diego Klabjan. (2025). Tricks and Plug-ins for Gradient Boosting for Transformers. <i>17th International OPT Workshop on Optimization for Machine Learning (NeurIPS 2025)</i>.'
 ---

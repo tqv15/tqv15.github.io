@@ -6,6 +6,7 @@ permalink: /publication/2025-topic-analysis-side-information
 excerpt: 'A neural-augmented approach to topic modeling incorporating side information.'
 date: 2025-12-05
 venue: '5th IEEE International Workshop on Multimodal AI (ICDM 2025)'
+venue_prefix: 'In the'
 paperurl: 'https://arxiv.org/pdf/2510.24918'
 citation: 'Biyi Fang, Truong Vo, Kripa Rajshekhar, and Diego Klabjan. (2025). Topic Analysis with Side Information: A Neural-Augmented LDA Approach. <i>5th IEEE International Workshop on Multimodal AI (ICDM 2025)</i>.'
 ---

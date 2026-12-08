@@ -7,129 +7,44 @@ author_profile: true
 
 {% include base_path %}
 
-<!-- Conferences & Workshops -->
-{% if site.publication_category %}
-  {% assign counter = 0 %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2 style="text-decoration: underline; font-size: 1.3em; margin-top: 2em;">{{ category[1].title }}</h2>
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% assign counter = counter | plus: 1 %}
-      {% assign authors = post.citation | split: '(' | first | strip %}
-      <div class="pub-entry">
-        <span class="pub-authors">
-          <i class="fa fa-file-text-o" aria-hidden="true"></i>
-          {% assign author_list = authors | split: ',' %}
-          {% for author in author_list %}
-            {% assign author_work = author | strip %}
-            {% if author_work contains " and " %}
-              {% assign parts = author_work | split: " and " %}
-              {% for part in parts %}
-                {% if forloop.first == false %}and {% endif %}
-                {% assign part_test = part | strip | downcase %}
-                {% if part_test contains "truong" and part_test contains "vo" %}
-                  <b>{{ part | strip }}</b>
-                {% else %}
-                  {{ part | strip }}
-                {% endif %}
-              {% endfor %}{% if forloop.last == false %},{% endif %}
-            {% else %}
-              {% assign author_test = author_work | downcase %}
-              {% if author_test contains "truong" and author_test contains "vo" %}
-                <b>{{ author_work }}</b>{% if forloop.last == false %},{% endif %}
-              {% else %}
-                {{ author_work }}{% if forloop.last == false %},{% endif %}
-              {% endif %}
-            {% endif %}
-          {% endfor %}
-          ({{ post.date | date: "%Y" }})
-        </span>
-        <a class="pub-title" href="{{ post.url }}">{{ post.title }}</a>.
-        <span class="pub-venue">{{ post.venue }}</span>
-        <!-- No PDF or Cite buttons -->
-      </div>
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% assign counter = 0 %}
-  {% for post in site.publications reversed %}
-    {% assign counter = counter | plus: 1 %}
-    {% assign authors = post.citation | split: '(' | first | strip %}
-    <p style="margin-top: 1.2em; margin-bottom: 0.5em; line-height: 1.6;">
-      [{{ counter }}]
-      {% assign author_list = authors | split: ',' %}
-      {% for author in author_list %}
-        {% assign author_work = author | strip %}
-        {% if author_work contains " and " %}
-          {% assign parts = author_work | split: " and " %}
-          {% for part in parts %}
-            {% if forloop.first == false %}and {% endif %}
-            {% assign part_test = part | strip | downcase %}
-            {% if part_test contains "truong" and part_test contains "vo" %}
-              <b>{{ part | strip }}</b>
-            {% else %}
-              {{ part | strip }}
-            {% endif %}
-          {% endfor %}{% if forloop.last == false %},{% endif %}
-        {% else %}
-          {% assign author_test = author_work | downcase %}
-          {% if author_test contains "truong" and author_test contains "vo" %}
-            <b>{{ author_work }}</b>{% if forloop.last == false %},{% endif %}
-          {% else %}
-            {{ author_work }}{% if forloop.last == false %},{% endif %}
-          {% endif %}
-        {% endif %}
-      {% endfor %}<br/>
-      <a href="{{ post.url }}" style="color: #52B5E5;">{{ post.title }}</a><br/>
-      In <strong>{{ post.venue }}</strong> ({{ post.date | date: "%Y" }}).
-    </p>
-  {% endfor %}
-{% endif %}
+{% comment %}
+  CV-style entries: [n] Authors. Title. In the Venue.
+  Authors come from the citation (text before the year); "Truong Vo" is bolded.
+  venue_prefix (e.g. "In", "In the", "Accepted to the") defaults to "In".
+{% endcomment %}
+
+{% assign pubs = site.publications | reverse %}
+<ol class="pub-list">
+{% for post in pubs %}
+  {% assign authors = post.citation | split: ' (' | first | strip %}
+  {% assign prefix = post.venue_prefix | default: "In" %}
+  <li class="pub-entry">
+    <span class="pub-num">[{{ forloop.index }}]</span>
+    <span class="pub-body">
+      {{ authors | replace: "Truong Vo", "<b>Truong Vo</b>" }}
+      <a class="pub-title" href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>.
+      {{ prefix }} {{ post.venue }}.
+    </span>
+  </li>
+{% endfor %}
+</ol>
 
 <style>
-.pub-authors {
-  font-size: 1.05em;
-  margin-bottom: 0.2em;
-}
-.pub-title {
-  color: #2196f3;
-  font-size: 1.13em;
-  font-weight: 500;
-  text-decoration: none !important;
-}
-.pub-venue {
-  font-size: 1em;
-  color: #444;
-  margin-bottom: 0.3em;
-}
-.pub-buttons {
-  margin-top: 0.3em;
-  margin-bottom: 1.1em;
-}
-.pub-btn {
-  background: #f5f5f5;
-  border: 1px solid #bdbdbd;
-  color: #2196f3;
-  border-radius: 5px;
-  padding: 2px 12px;
-  font-size: 0.98em;
-  margin-right: 7px;
-  cursor: pointer;
-  text-decoration: none !important;
-  transition: background 0.2s;
-}
-.pub-btn:hover {
-  background: #e3f2fd;
+.pub-list {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
 }
 .pub-entry {
-  margin-bottom: 1.5em;
+  display: flex;
+  gap: 0.6em;
+  margin-bottom: 1em;
+  line-height: 1.6;
+}
+.pub-num {
+  flex: 0 0 auto;
+}
+.pub-title {
+  text-decoration: none !important;
 }
 </style>
-
-{% assign my_names = "Truong Vo" | split: ", " %}

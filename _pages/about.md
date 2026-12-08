@@ -40,10 +40,10 @@ Service
 
 Recent News
 ======
-* [SpecNorm: Evaluating LLM Sensitivity to Within-Country Subgroup Norms](/publication/2026-specnorm) accepted to the 2nd Workshop on LLMs for Social Reasoning and Simulation (NeurIPS 2026)
+* **Truong Vo**, Phuc Vo, Chi Nguyen, and Sanmi Koyejo. [SpecNorm: Evaluating LLM Sensitivity to Within-Country Subgroup Norms](/publication/2026-specnorm). Accepted to the 2nd Workshop on LLMs for Social Reasoning and Simulation (NeurIPS 2026).
 * Started my Ph.D. at the National University of Singapore (Aug 2026)
-* [CURE: Cultural Understanding and Reasoning Evaluation for "Thick" Alignment in LLMs](/publication/2026-cultural-understanding-evaluation) accepted to the 3rd AI Governance Workshop (AAAI 2026)
-* [Tricks and Plug-ins for Gradient Boosting in Image Classification](/publication/2025-gradient-boosting-image-classification) accepted to IEEE BigData 2025
-* [Topic Analysis with Side Information: A Neural-Augmented LDA Approach](/publication/2025-topic-analysis-side-information) accepted to the 5th IEEE International Workshop on Multimodal AI (ICDM 2025)
-* [Tricks and Plug-ins for Gradient Boosting for Transformers](/publication/2025-gradient-boosting-transformers) accepted to the 17th OPT Workshop on Optimization for Machine Learning (NeurIPS 2025)
-* [Stochastic Large-Scale Machine Learning Algorithms with Distributed Features and Observations](/publication/2024-stochastic-distributed-algorithms) accepted to IEEE BigData 2024
+* **Truong Vo**, Phuc Vo, Chi Nguyen, and Sanmi Koyejo. [CURE: Cultural Understanding and Reasoning Evaluation for “Thick” Alignment in LLMs](/publication/2026-cultural-understanding-evaluation). In the 3rd AI Governance Workshop (AAAI 2026).
+* Biyi Fang, **Truong Vo**, Jean Utke, and Diego Klabjan. [Tricks and Plug-ins for Gradient Boosting in Image Classification](/publication/2025-gradient-boosting-image-classification). In Proceedings of the 2025 IEEE International Conference on Big Data (BigData 2025).
+* Biyi Fang, **Truong Vo**, Kripa Rajshekhar, and Diego Klabjan. [Topic Analysis with Side Information: A Neural-Augmented LDA Approach](/publication/2025-topic-analysis-side-information). In the 5th IEEE International Workshop on Multimodal AI (ICDM 2025).
+* Biyi Fang, **Truong Vo**, Jean Utke, and Diego Klabjan. [Tricks and Plug-ins for Gradient Boosting for Transformers](/publication/2025-gradient-boosting-transformers). In the 17th International OPT Workshop on Optimization for Machine Learning (NeurIPS 2025).
+* Biyi Fang, **Truong Vo**, and Diego Klabjan. [Stochastic Large-Scale Machine Learning Algorithms with Distributed Features and Observations](/publication/2024-stochastic-distributed-algorithms). In Proceedings of the 2024 IEEE International Conference on Big Data (BigData 2024).

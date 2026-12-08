@@ -1,11 +1,12 @@
 ---
-title: "CURE: Cultural Understanding and Reasoning Evaluation for 'Thick' Alignment in LLMs"
+title: "CURE: Cultural Understanding and Reasoning Evaluation for “Thick” Alignment in LLMs"
 collection: publications
 category: conferences
 permalink: /publication/2026-cultural-understanding-evaluation
 excerpt: 'CURE requires LLMs to explain cultural judgments across 145 countries, revealing models achieving 75–82% accuracy fail when justifying reasoning, proving current benchmarks overestimate cultural competence through pattern matching vs understanding.'
 date: 2026-01-01
 venue: '3rd AI Governance Workshop (AAAI 2026)'
+venue_prefix: 'In the'
 paperurl: 'https://openreview.net/pdf?id=c4a4wEo1K5'
 citation: 'Truong Vo, Phuc Vo, Chi Nguyen, and Sanmi Koyejo. (2026). CURE: Cultural Understanding and Reasoning Evaluation for "Thick" Alignment in LLMs. <i>3rd AI Governance Workshop (AAAI 2026)</i>.'
 ---
