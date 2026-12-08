@@ -9,8 +9,6 @@ redirect_from:
 
 I am a Ph.D. student in Information Systems & Analytics at the School of Computing, National University of Singapore, advised by Professor Jiancong Xiao. Previously, I was a Research Assistant at Stanford Trustworthy AI Research, working with Professor Sanmi Koyejo.
 
-Research Interests
-======
 My research focuses on developing fair and reliable AI for diverse human communities. I study multicultural AI, building benchmarks that test whether models understand and respect differences across cultures and communities, and developing alignment methods that help models reflect diverse values to achieve pluralism. My work on reliable and aligned agents involves developing oversight and monitoring methods to detect misalignment in LLM agents and improve human-AI collaboration.
 
 Education
