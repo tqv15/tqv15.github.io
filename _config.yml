@@ -9,9 +9,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "Truong Quang Vo"
+title                    : "Vo Quang Truong"
 title_separator          : "-"
-name                     : &name "Truong Quang Vo"
+name                     : &name "Vo Quang Truong"
 description              : &description "Ph.D. Student in Information Systems & Analytics at NUS - Research on multicultural AI, pluralistic alignment, and reliable LLM agents"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://tqv15.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -24,7 +24,7 @@ repository               : "tqv15/tqv15.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Truong Quang Vo"
+  name             : "Vo Quang Truong"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. Student in Information Systems & Analytics, National University of Singapore"
   location         : "Singapore"
