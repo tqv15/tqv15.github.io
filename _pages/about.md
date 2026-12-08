@@ -29,11 +29,6 @@ Professional Experience
 * **AI Engineer Intern**, Sabre Holdings, Southlake, TX (Sep 2025 – Dec 2025)
 * **Applied AI Intern**, Mintel Group, Chicago, IL (Sep 2024 – Jun 2025)
 
-Teaching Experience
-======
-* **Teaching Assistant**, Computational Methods for Engineering, Drexel University (Sep 2022 – Dec 2022)
-* **Teaching Assistant**, Introductory Programming for Engineers, Drexel University (Jan 2022 – Apr 2022)
-
 Awards
 ======
 * MLDS Student Research Blog Winner, Northwestern University (2025)
