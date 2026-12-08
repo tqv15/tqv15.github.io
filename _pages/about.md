@@ -21,33 +21,15 @@ Education
 
 Research Experience
 ======
-* **Graduate Researcher**, National University of Singapore (Aug 2026 – Present)
-  * Advisor: Jiancong Xiao
-  * Pluralism: Developing post-training methods aligning LLMs to diverse population preferences, preserving minority views.
-  * Iconological Evaluation: Building a culturally grounded benchmark of 7.4K+ paintings to diagnose failures in VLMs' symbolic understanding.
-* **Research Assistant**, Stanford University, Stanford Trustworthy AI Research (Jun 2025 – Aug 2026)
-  * Advisor: Sanmi Koyejo
-  * CURE: Developed an evaluation framework detecting that correct answers often lack grounded reasoning.
-  * SpecNorm: Built a benchmark testing LLMs' recognition of within-nation cultural practices.
-  * Agent Oversight: Developing a monitoring system to detect coding-agent misalignment and improve user oversight.
-  * Synthetic Gradient: Studying when local gradients can replace backpropagation, reducing backward computation.
-* **Graduate Research Assistant**, Northwestern University, Center for Deep Learning (Jun 2024 – Jun 2025)
-  * Advisor: Diego Klabjan
-  * Gradient Boosting: Developed boosting methods for CNNs and Transformers, speeding up ensemble training with importance sampling.
-  * Neural-Augmented LDA: Developed a topic model that extends Bayesian LDA to side data with neural networks.
-  * Distributed Optimization: Developed a stochastic algorithm for training with data split across both features and observations.
+* **Graduate Researcher**, National University of Singapore (Aug 2026 – Present), advised by Jiancong Xiao
+* **Research Assistant**, Stanford Trustworthy AI Research, Stanford University (Jun 2025 – Aug 2026), advised by Sanmi Koyejo
+* **Graduate Research Assistant**, Center for Deep Learning, Northwestern University (Jun 2024 – Jun 2025), advised by Diego Klabjan
 
 Professional Experience
 ======
 * **Research Engineer**, VinDynamics, Hanoi, VN (Jan 2026 – Jul 2026)
-  * Designed a long- and short-term memory system for household humanoid robots.
-  * Developed a full-duplex speech-to-speech engine with knowledge-base grounding and safety guardrails for natural conversation.
 * **AI Engineer Intern**, Sabre Holdings, Southlake, TX (Sep 2025 – Dec 2025)
-  * Built a multi-agent air-travel recommender (AutoGen) on Sabre's search and purchase-prediction APIs.
-  * Automated end-to-end email delivery of flight recommendations with SendGrid.
 * **Applied AI Intern**, Mintel Group, Chicago, IL (Sep 2024 – Jun 2025)
-  * Designed an AI workflow for market analysis with natural language SQL querying.
-  * Built an agentic RAG system (Pinecone) to extract key market information.
 
 Teaching Experience
 ======
@@ -65,7 +47,10 @@ Service
 
 Recent News
 ======
-* **2026**: [SpecNorm](/publication/2026-specnorm) accepted to the 2nd Workshop on LLMs for Social Reasoning and Simulation (NeurIPS 2026)
-* **2026**: Started my Ph.D. at the National University of Singapore
-* **2025**: [CURE](/publication/2026-cultural-understanding-evaluation) accepted to the 3rd AI Governance Workshop (AAAI 2026)
-* **2025**: Papers accepted to ICDM 2025 Workshop on Multimodal AI, NeurIPS 2025 OPT Workshop, and IEEE BigData 2025
+* **2026**: Paper accepted to the 2nd Workshop on LLMs for Social Reasoning and Simulation (NeurIPS 2026) - [SpecNorm: Evaluating LLM Sensitivity to Within-Country Subgroup Norms](/publication/2026-specnorm)
+* **Aug 2026**: Started my Ph.D. at the National University of Singapore
+* **Dec 2025**: Paper accepted to the 3rd AI Governance Workshop (AAAI 2026) - [CURE: Cultural Understanding and Reasoning Evaluation for "Thick" Alignment in LLMs](/publication/2026-cultural-understanding-evaluation)
+* **Nov 2025**: Paper accepted to IEEE BigData 2025 - [Tricks and Plug-ins for Gradient Boosting in Image Classification](/publication/2025-gradient-boosting-image-classification)
+* **Oct 2025**: Paper accepted to the 5th IEEE International Workshop on Multimodal AI (ICDM 2025) - [Topic Analysis with Side Information: A Neural-Augmented LDA Approach](/publication/2025-topic-analysis-side-information)
+* **Sep 2025**: Paper accepted to the 17th OPT Workshop on Optimization for Machine Learning (NeurIPS 2025) - [Tricks and Plug-ins for Gradient Boosting for Transformers](/publication/2025-gradient-boosting-transformers)
+* **Nov 2024**: Paper accepted to IEEE BigData 2024 - [Stochastic Large-Scale Machine Learning Algorithms with Distributed Features and Observations](/publication/2024-stochastic-distributed-algorithms)
