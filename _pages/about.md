@@ -6,104 +6,66 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a Master's student in Machine Learning and Data Science at Northwestern University and a Visiting Student Researcher at Stanford's Trustworthy AI Research Lab, working with Professor Sanmi Koyejo.
 
-My research focuses on developing **trustworthy and reliable large language models**, with particular interests in:
-- Fine-grained evaluation frameworks for identifying strengths and limitations of LLMs
-- Synthetic data generation to induce and refine desired model behaviors
-- Efficient machine learning algorithms for large-scale model training and adaptation
+I am a Ph.D. student in Information Systems & Analytics at the School of Computing, National University of Singapore, advised by Professor Jiancong Xiao. Previously, I was a Research Assistant at Stanford Trustworthy AI Research, working with Professor Sanmi Koyejo.
 
----
-## Education
+Research Interests
+======
+My research focuses on developing fair and reliable AI for diverse human communities. I study multicultural AI, building benchmarks that test whether models understand and respect differences across cultures and communities, and developing alignment methods that help models reflect diverse values to achieve pluralism. My work on reliable and aligned agents involves developing oversight and monitoring methods to detect misalignment in LLM agents and improve human-AI collaboration.
 
-<table style="border:none; border-collapse: collapse; width: 100%;">
-<tr style="border:none;">
-<td style="border:none; width: 150px; vertical-align: middle; padding-right: 20px;">
-<img src="/images/northwestern-logo.png" alt="Northwestern University" width="150"/>
-</td>
-<td style="border:none; vertical-align: middle; font-size: 1.2em;">
-<strong style="font-size: 1.2em;">Northwestern University</strong> | <em>Evanston, IL</em><br/>
-M.S. in Machine Learning and Data Science (December 2025)<br/>
-GPA: 3.98/4.0
-</td>
-</tr>
-</table>
+Education
+======
+* **Ph.D. in Information Systems & Analytics**, National University of Singapore, School of Computing (Aug 2026 – Present)
+* **M.S. in Machine Learning & Data Science**, Northwestern University, School of Engineering (Sep 2024 – Dec 2025)
+* **B.S. in Chemical Engineering**, Drexel University, College of Engineering (Sep 2019 – Sep 2023)
 
-<table style="border:none; border-collapse: collapse; width: 100%; margin-top: 20px;">
-<tr style="border:none;">
-<td style="border:none; width: 150px; vertical-align: middle; padding-right: 20px;">
-<img src="/images/drexel-logo.png" alt="Drexel University" width="150"/>
-</td>
-<td style="border:none; vertical-align: middle; font-size: 1.2em;">
-<strong style="font-size: 1.2em;">Drexel University</strong> | <em>Philadelphia, PA</em><br/>
-B.S. in Chemical Engineering (September 2023)<br/>
-GPA: 3.77/4.0 | Award: <em>Students Tackling Advanced Research Scholars</em>
-</td>
-</tr>
-</table>
+Research Experience
+======
+* **Graduate Researcher**, National University of Singapore (Aug 2026 – Present)
+  * Advisor: Jiancong Xiao
+  * Pluralism: Developing post-training methods aligning LLMs to diverse population preferences, preserving minority views.
+  * Iconological Evaluation: Building a culturally grounded benchmark of 7.4K+ paintings to diagnose failures in VLMs' symbolic understanding.
+* **Research Assistant**, Stanford University, Stanford Trustworthy AI Research (Jun 2025 – Aug 2026)
+  * Advisor: Sanmi Koyejo
+  * CURE: Developed an evaluation framework detecting that correct answers often lack grounded reasoning.
+  * SpecNorm: Built a benchmark testing LLMs' recognition of within-nation cultural practices.
+  * Agent Oversight: Developing a monitoring system to detect coding-agent misalignment and improve user oversight.
+  * Synthetic Gradient: Studying when local gradients can replace backpropagation, reducing backward computation.
+* **Graduate Research Assistant**, Northwestern University, Center for Deep Learning (Jun 2024 – Jun 2025)
+  * Advisor: Diego Klabjan
+  * Gradient Boosting: Developed boosting methods for CNNs and Transformers, speeding up ensemble training with importance sampling.
+  * Neural-Augmented LDA: Developed a topic model that extends Bayesian LDA to side data with neural networks.
+  * Distributed Optimization: Developed a stochastic algorithm for training with data split across both features and observations.
 
----
+Professional Experience
+======
+* **Research Engineer**, VinDynamics, Hanoi, VN (Jan 2026 – Jul 2026)
+  * Designed a long- and short-term memory system for household humanoid robots.
+  * Developed a full-duplex speech-to-speech engine with knowledge-base grounding and safety guardrails for natural conversation.
+* **AI Engineer Intern**, Sabre Holdings, Southlake, TX (Sep 2025 – Dec 2025)
+  * Built a multi-agent air-travel recommender (AutoGen) on Sabre's search and purchase-prediction APIs.
+  * Automated end-to-end email delivery of flight recommendations with SendGrid.
+* **Applied AI Intern**, Mintel Group, Chicago, IL (Sep 2024 – Jun 2025)
+  * Designed an AI workflow for market analysis with natural language SQL querying.
+  * Built an agentic RAG system (Pinecone) to extract key market information.
 
-## Experience
+Teaching Experience
+======
+* **Teaching Assistant**, Computational Methods for Engineering, Drexel University (Sep 2022 – Dec 2022)
+* **Teaching Assistant**, Introductory Programming for Engineers, Drexel University (Jan 2022 – Apr 2022)
 
-**Research**
+Awards
+======
+* MLDS Student Research Blog Winner, Northwestern University (2025)
+* Students Tackling Advanced Research Scholar, Drexel University (2020)
 
-<table style="border:none; border-collapse: collapse; width: 100%;">
-<tr style="border:none;">
-<td style="border:none; width: 150px; vertical-align: middle; padding-right: 20px;">
-<img src="/images/stanford-logo.png" alt="Stanford University" width="150"/>
-</td>
-<td style="border:none; vertical-align: middle; font-size: 1.2em;">
-<strong style="font-size: 1.2em;">Visiting Student Researcher</strong> | <em>June 2025 – Present</em><br/>
-Stanford Trustworthy AI Research Lab, Stanford University
-</td>
-</tr>
-</table>
+Service
+======
+* Program Committee Member: IJCNN 2026, WSDM 2026, SAC 2026
 
-<table style="border:none; border-collapse: collapse; width: 100%; margin-top: 20px;">
-<tr style="border:none;">
-<td style="border:none; width: 150px; vertical-align: middle; padding-right: 20px;">
-<img src="/images/northwestern-logo.png" alt="Northwestern University" width="150"/>
-</td>
-<td style="border:none; vertical-align: middle; font-size: 1.2em;">
-<strong style="font-size: 1.2em;">Graduate Research Assistant</strong> | <em>June 2024 – May 2025</em><br/>
-Center for Deep Learning, Northwestern University
-</td>
-</tr>
-</table>
-
-**Professional**
-
-<table style="border:none; border-collapse: collapse; width: 100%; margin-top: 20px;">
-<tr style="border:none;">
-<td style="border:none; width: 150px; vertical-align: middle; padding-right: 20px;">
-<img src="/images/sabre-logo.png" alt="Sabre Holdings" width="150"/>
-</td>
-<td style="border:none; vertical-align: middle; font-size: 1.2em;">
-<strong style="font-size: 1.2em;">AI Engineer Intern</strong> | <em>September 2025 – Present</em><br/>
-Sabre Holdings (Remote)
-</td>
-</tr>
-</table>
-
-<table style="border:none; border-collapse: collapse; width: 100%; margin-top: 20px;">
-<tr style="border:none;">
-<td style="border:none; width: 150px; vertical-align: middle; padding-right: 20px;">
-<img src="/images/mintel-logo.png" alt="Mintel Group" width="150"/>
-</td>
-<td style="border:none; vertical-align: middle; font-size: 1.2em;">
-<strong style="font-size: 1.2em;">Applied AI Intern</strong> | <em>September 2024 – May 2025</em><br/>
-Mintel Group (Remote)
-</td>
-</tr>
-</table>
-
----
-
-## Recent News
-
-- **December 2025**: Two papers accepted to AAAI 2026 Workshop on AI for Governance - [Cultural Understanding and Reasoning Evaluation](/publication/2026-cultural-understanding-evaluation) and [Toward Comprehensive Cultural Alignment in LLMs](/publication/2026-comprehensive-cultural-alignment)
-- **November 2025**: Paper accepted to IEEE BigData 2025 - [Gradient Boosting in Image Classification](/publication/2025-gradient-boosting-image-classification)
-- **October 2025**: Paper accepted to ICDM 2025 Workshop on Multimodal AI - [Topic Analysis with Side Information](/publication/2025-topic-analysis-side-information)
-- **September 2025**: Paper accepted to NeurIPS 2025 Workshop on Optimization - [Efficient Training of CNN Ensembles](/publication/2025-efficient-training-cnn-ensembles) 
-- **November 2024**: Paper accepted to IEEE BigData 2024 - [Stochastic Large-Scale Algorithms with Distributed Features](/publication/2024-stochastic-distributed-algorithms)
+Recent News
+======
+* **2026**: [SpecNorm](/publication/2026-specnorm) accepted to the 2nd Workshop on LLMs for Social Reasoning and Simulation (NeurIPS 2026)
+* **2026**: Started my Ph.D. at the National University of Singapore
+* **2025**: [CURE](/publication/2026-cultural-understanding-evaluation) accepted to the 3rd AI Governance Workshop (AAAI 2026)
+* **2025**: Papers accepted to ICDM 2025 Workshop on Multimodal AI, NeurIPS 2025 OPT Workshop, and IEEE BigData 2025
