@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student in Information Systems & Analytics at the School of Computing, National University of Singapore, advised by Professor [Jiancong Xiao](https://jiancongxiao.github.io/). Previously, I was a Research Assistant at Stanford Trustworthy AI Research, working with Professor [Sanmi Koyejo](https://cs.stanford.edu/~sanmi/), and a Graduate Research Assistant at the Center for Deep Learning, Northwestern University, working with Professor [Diego Klabjan](https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/klabjan-diego.html).
+I am a Ph.D. student in Information Systems & Analytics at the School of Computing, National University of Singapore, advised by Professor [Jiancong Xiao](https://jiancongxiao.github.io/). Previously, I was a Research Assistant at Stanford Trustworthy AI Research, working with Professor [Sanmi Koyejo](https://cs.stanford.edu/~sanmi/), and a Graduate Research Assistant at the Center for Deep Learning, Northwestern University, working with Professor [Diego Klabjan](https://dynresmanagement.com).
 
 My research focuses on developing fair and reliable AI for diverse human communities. I study multicultural AI, building benchmarks that test whether models understand and respect differences across cultures and communities, and developing alignment methods that help models reflect diverse values to achieve pluralism. My work on reliable and aligned agents involves developing oversight and monitoring methods to detect misalignment in LLM agents and improve human-AI collaboration.
 
